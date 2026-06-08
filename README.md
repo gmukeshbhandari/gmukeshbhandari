@@ -1,4 +1,11 @@
 ## Hi there 👋
+<img width="2448" height="3264" alt="Mukesh Bhandari Photo" src="https://github.com/user-attachments/assets/f6b1fa79-2377-4974-a382-253efcb35869" />
+
+## My Website
+🌐 Visit my website: [My Website](https://mukeshbhandari.com.np)
+
+🐦 X (Twitter): [@_itsmukes_](https://x.com/_itsmukes_)
+
 
 <!--
 **gmukeshbhandari/gmukeshbhandari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
