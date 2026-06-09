@@ -1,4 +1,3 @@
-## Hi there 👋
 <img width="2448" height="3264" alt="Mukesh Bhandari Photo" src="https://github.com/user-attachments/assets/f6b1fa79-2377-4974-a382-253efcb35869" />
 
 ## My Website
