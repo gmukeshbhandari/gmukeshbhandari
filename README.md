@@ -2,7 +2,7 @@
 <img width="2448" height="3264" alt="Mukesh Bhandari Photo" src="https://github.com/user-attachments/assets/f6b1fa79-2377-4974-a382-253efcb35869" />
 
 ## My Website
-🌐 Visit my website: [My Website](https://mukeshbhandari.com.np)
+🌐 Visit my website: [https://mukeshbhandari.com.np](https://mukeshbhandari.com.np)
 
 🐦 X (Twitter): [@_itsmukes_](https://x.com/_itsmukes_)
 
